@@ -1,2 +1,0 @@
-# Welcome to the Kennesaw AGVT Software Team Tutorial Wiki!
-You can find links to individual tutorials in the sidebar on the right. We recommend completing tutorials in the following order, as they are designed to build off each other. You may jump to a specific tutorial if you feel you have a grasp on the previous ones, but note some information may be omitted due to it being including in a previous tutorial.  
