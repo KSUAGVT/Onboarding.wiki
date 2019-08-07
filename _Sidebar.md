@@ -1,2 +1,11 @@
 # Recommended Tutorial Order:
 1. [Linux and Bash (Ubuntu)](https://github.com/KSUAGVT/Onboarding/wiki/Linux-and-Bash-(Ubuntu))
+1. [IDE ans VS Code]()
+1. [Basic Python Development]()
+1. [Basic C++ Development]()
+1. [GitHub and VCS]()
+1. [Robot Operating System (ROS)]()
+1. [Computer Vison and OpenCV]()
+1. [Machine Learning through Keras]()
+1. [Simulating in ROS with Gazebo]()
+1. [LIDAR data and Point Cloud Library]()
